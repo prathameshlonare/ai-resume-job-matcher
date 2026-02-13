@@ -1,0 +1,98 @@
+================================================================================
+                    SAMPLE RESUME AND JOB DESCRIPTION
+                           For Testing the App
+================================================================================
+
+================================================================================
+                              SAMPLE RESUME
+================================================================================
+
+JOHN DOE
+Email: john.doe@email.com | Phone: +1 234-567-8900 | LinkedIn: linkedin.com/in/johndoe
+
+PROFESSIONAL SUMMARY
+Experienced Machine Learning Engineer with 3+ years of expertise in developing 
+AI solutions. Proficient in Python, TensorFlow, and scikit-learn. Strong 
+background in NLP and computer vision applications.
+
+TECHNICAL SKILLS
+- Programming: Python, Java, SQL, R
+- Machine Learning: TensorFlow, PyTorch, scikit-learn, Keras
+- Data Analysis: pandas, NumPy, Matplotlib, Seaborn
+- NLP: NLTK, spaCy, Transformers
+- Databases: MySQL, PostgreSQL, MongoDB
+- Cloud: AWS, Google Cloud Platform
+- Tools: Git, Docker, Jupyter, Linux
+
+PROJECTS
+1. Customer Churn Prediction Model
+   - Built a Random Forest classifier to predict customer churn
+   - Achieved 92% accuracy using scikit-learn and pandas
+
+2. Sentiment Analysis API
+   - Developed REST API using Flask for sentiment analysis
+   - Used NLP techniques with NLTK and spaCy
+
+3. Image Classification System
+   - Built CNN model using TensorFlow for image classification
+   - Achieved 95% accuracy on test dataset
+
+EDUCATION
+Bachelor of Technology in Computer Science
+University of Technology, 2020-2024
+CGPA: 8.5/10
+
+INTERNSHIPS
+Machine Learning Intern
+Tech Corp Inc., June 2023 - August 2023
+- Developed recommendation system using collaborative filtering
+- Worked with team of 5 engineers on NLP projects
+
+================================================================================
+                          SAMPLE JOB DESCRIPTION
+================================================================================
+
+JOB TITLE: Machine Learning Engineer
+
+JOB DESCRIPTION:
+We are looking for a talented Machine Learning Engineer to join our growing 
+engineering team. The ideal candidate will have strong experience in Python, 
+machine learning frameworks like TensorFlow or PyTorch, and practical knowledge 
+of NLP and data science libraries.
+
+REQUIREMENTS:
+- 2+ years of experience in machine learning and AI
+- Proficiency in Python, TensorFlow, PyTorch, scikit-learn
+- Experience with NLP technologies (NLTK, spaCy)
+- Strong analytical and problem-solving skills
+- Knowledge of cloud platforms (AWS or GCP)
+- Familiarity with databases (SQL, NoSQL)
+- Good communication skills
+
+PREFERRED QUALIFICATIONS:
+- Experience with deep learning and neural networks
+- Knowledge of computer vision
+- Experience with Docker and cloud deployment
+- Background in building REST APIs
+
+WHAT WE OFFER:
+- Competitive salary and benefits
+- Remote work flexibility
+- Learning opportunities
+- Collaborative work environment
+
+HOW TO APPLY:
+Submit your resume and portfolio to careers@company.com
+
+================================================================================
+                            EXPECTED RESULT
+================================================================================
+
+When you input the above resume and job description into the app, you should 
+get a HIGH match score (around 80-90%) because:
+
+1. Resume mentions: Python, TensorFlow, scikit-learn, NLP, pandas, NumPy
+2. Job requires: Python, TensorFlow, PyTorch, scikit-learn, NLP, AWS, SQL
+3. Strong alignment in technical skills
+
+================================================================================
